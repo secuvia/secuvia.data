@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #020617;
+  color: #e5e7eb;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 28px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.logo img {
+  width: 34px;
+  height: 34px;
+}
+
+nav a {
+  color: #cbd5f5;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* MAIN */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+.login-card {
+  width: 360px;
+  background: #0f172a;
+  border-radius: 14px;
+  padding: 32px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.45);
+}
+
+.login-card h2 {
+  text-align: center;
+  color: white;
+}
+
+.login-card p {
+  text-align: center;
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 22px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  color: white;
+}
+
+input:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.error {
+  color: #f87171;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  border-top: 1px solid #1f2937;
+  padding: 24px;
+}
+
+.footer-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+footer h4 {
+  color: white;
+  font-size: 14px;
+}
+
+footer p, footer a {
+  font-size: 13px;
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #38bdf8;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #64748b;
+}
